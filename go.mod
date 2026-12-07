@@ -1,9 +1,9 @@
 module github.com/i3ash/fortify
 
-go 1.26.0
+go 1.27.0
 
 require (
-	github.com/deatil/go-cryptobin v1.1.1022
+	github.com/deatil/go-cryptobin v1.1.1027
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/crypto v0.58.0
 	golang.org/x/sys v0.49.0
